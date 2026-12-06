@@ -9,36 +9,36 @@ public class Ahmed {
 }
 ```
 
-### 👨‍💻 About me
+### About me
 > I'm a Software Engineering student at Universidade Lusófona do Porto, pragmatically driven with a strong focus on backend architectures and database engineering. I enjoy translating theoretical concepts into functional, optimized code and scalable web solutions.
 
-### 🎓 Education, Certifications & Events
+### Education, Certifications & Events
 * **BSc in Software Engineering** — Universidade Lusófona do Porto *(Expected Graduation: 2027)*
 * **Jovem + Digital Web Programming (350h)** — Intensive practical training covering C/C++, SQL, Software Engineering, and Web Development *(2026)*.
 * **NDC Porto 2025 & 2026** — Volunteer crew member & Conference Participant, engaging with the global software development community.
 * **Portuguese Order of Engineers (OE) & Order of Technical Engineers (OET)** — Admitted as a Student Member in Software Engineering.
 
-### 🌍 Languages
-* 🇸🇦 **Arabic** — Native
-* 🇵🇹 **Portuguese** — Fluent
-* 🇬🇧 **English** — Intermediate
-* 🇹🇷 **Turkish** — Intermediate
+### Languages
+* **Arabic** — Advanced
+* **Portuguese** — Advanced
+* **English** — Intermediate
+* **Turkish** — Intermediate
 
-### 💻 Skills
+### Skills
 <p align="left">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=py,java,c,html,css,mysql" />
   </a>
 </p>
 
-### 🛠️ Tools & Environment
+### Tools & Environment
 <p align="left">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=git,github,linux,ubuntu,vscode" />
   </a>
 </p>
 
-### 📫 Socials
+### Socials
 <p align="left">
   <a href="https://www.linkedin.com/in/ahmed-al-majmaie-24397623b/" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin" />
