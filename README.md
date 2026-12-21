@@ -21,8 +21,8 @@ public class Ahmed {
 ### Languages
 * **Arabic** — Advanced
 * **Portuguese** — Advanced
-* **English** — Intermediate
-* **Turkish** — Intermediate
+* **English** — B1
+* **Turkish** — A2
 
 ### Skills
 <p align="left">
